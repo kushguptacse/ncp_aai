@@ -4,4 +4,4 @@ Contains note for NCP AAI certification
 
 ## Table of contents
 
-- [Agentic AI fundamentals](agentic-ai-fundamentals.md)
+- [Agentic AI fundamentals](doc/agentic-ai-fundamentals.md)
