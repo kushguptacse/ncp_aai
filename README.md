@@ -1,7 +1,7 @@
 # ncp_aai
 
-Contains note for NCP AAI certification
+Study notes for the NCP AAI certification. Keep one Markdown note per transcript.
 
 ## Table of contents
 
-- [Agentic AI fundamentals](doc/agentic-ai-fundamentals.md)
+1. [Agentic AI fundamentals](doc/agent_fundamentals/agentic-ai-fundamentals.md)
